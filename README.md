@@ -19,7 +19,7 @@ Many MIDI drum loops come on incorrect channels, which prevents them from playin
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/ch10.git
+   git clone https://github.com/carlca/ch10.git
    cd ch10
    ```
 
@@ -75,4 +75,3 @@ British users....
 [MIT](licence.txt)
 Other users 😉...
 [MIT](license.txt)
-
