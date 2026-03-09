@@ -1,0 +1,8 @@
+#!/bin/zsh
+# Wrapper script to run ch10.py
+
+SCRIPT_DIR="$(cd "$(dirname "${(%):-%x}")" && pwd)"
+PYTHON="python3"
+CONVERTER="$SCRIPT_DIR/ch10.py"
+
+"$PYTHON" "$CONVERTER" "$@"
