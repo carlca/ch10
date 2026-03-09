@@ -71,6 +71,8 @@ The good news: originals are always backed up to `originals.zip`, so you can rec
 - [mido](https://mido.readthedocs.io/) - `pip install mido`
 
 ## License
+British users....
+[MIT](licence.txt)
+Other users 😉...
+[MIT](license.txt)
 
-MIT
-# ch10
